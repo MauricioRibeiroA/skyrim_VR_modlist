@@ -1,0 +1,2 @@
+# skyrim_VR_modlist
+modlist_em_desenvolvimento_skyrimVR
